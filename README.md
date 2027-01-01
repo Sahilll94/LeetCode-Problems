@@ -24,6 +24,10 @@ Each file in this repository corresponds to a specific LeetCode problem and foll
 - [3. Reverse String](./Reverse_String.cpp)
 - [4. First Bad Version](./First_Bad_Version.cpp)
 - [5. Continuous Subarray Sum](./Continuous_Subarray_Sum.cpp)
+- [6. Kth Distinct String in an Array](./Kth_Distinct_String_in_an_Array.cpp)
+- [7. Subarray Sums Divisible by K](./Subarray_Sums_Divisible_by_K.cpp)
+- [8. Find Center of Star Graph](./Find_Center_of_Star_Graph.cpp)
+- [9. Maximum Star Sum of a Graph](./Maximum_Star_Sum_of_a_Graph.cpp)
 
 Feel free to explore, learn, and contribute!
 
