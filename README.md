@@ -22,6 +22,8 @@ Each file in this repository corresponds to a specific LeetCode problem and foll
 - [1. Linked List Cycle](./Linked_List_Cycle.cpp)
 - [2. Middle of the Linked List](./Middle_of_the_Linked_List.cpp)
 - [3. Reverse String](./Reverse_String.cpp)
+- [4. First Bad Version](./First_Bad_Version.cpp)
+- [5. Continuous Subarray Sum](./Continuous_Subarray_Sum.cpp)
 
 Feel free to explore, learn, and contribute!
 
