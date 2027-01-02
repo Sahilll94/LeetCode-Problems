@@ -28,6 +28,8 @@ Each file in this repository corresponds to a specific LeetCode problem and foll
 - [7. Subarray Sums Divisible by K](./Subarray_Sums_Divisible_by_K.cpp)
 - [8. Find Center of Star Graph](./Find_Center_of_Star_Graph.cpp)
 - [9. Maximum Star Sum of a Graph](./Maximum_Star_Sum_of_a_Graph.cpp)
+- [10. Second Largest Digit in a String](./Second_Largest_Digit_in_a_String.cpp)
+- [11. Subarray Sum Equals K](./Subarray_Sum_Equals_K.cpp)
 
 Feel free to explore, learn, and contribute!
 
